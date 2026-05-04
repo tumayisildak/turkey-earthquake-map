@@ -1,4 +1,4 @@
-# 🌍 Türkiye Deprem Haritası
+#  Türkiye Deprem Haritası
 
 [![Python](https://img.shields.io/badge/Python-3.10+-blue?logo=python&logoColor=white)](https://python.org)
 [![Veri Kaynağı](https://img.shields.io/badge/Veri-USGS_Earthquake_Catalog-orange)](https://earthquake.usgs.gov)
