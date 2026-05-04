@@ -4,7 +4,10 @@ __pycache__/
 *.pyc
 *.pyo
 .env
-output/
+output/*
+!output/analysis_charts.png
+!output/map.png
+!output/turkey_earthquakes.html
 .DS_Store
 *.egg-info/
 dist/
