@@ -36,7 +36,7 @@ Büyüklük dağılımı, günlük zaman serisi, derinlik kategorileri ve en gü
   - Günlük deprem zaman serisi
   - Derinlik kategorisi pasta grafiği
   - En güçlü 10 deprem çubuk grafiği
-- **Komut satırı argümanları** — gün ve eşik değerini dışarıdan geçirin
+- **Komut satırı argümanları** — gün ve eşik değerini dışarıdan geçirin.
 
 ---
 
